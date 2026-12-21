@@ -1,4 +1,3 @@
-cat > src/model.py << 'EOF'
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import classification_report, confusion_matrix, f1_score
@@ -39,4 +38,3 @@ def train_model(n=5000, seed=42):
         "confusion": confusion_matrix(y_te, pred, labels=[0, 1, 2, 3]),
     }
     return model, df, metrics
-EOF

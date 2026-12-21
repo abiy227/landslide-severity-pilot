@@ -1,4 +1,3 @@
-cat > src/data_generator.py << 'EOF'
 import numpy as np
 import pandas as pd
 
@@ -69,4 +68,3 @@ def generate_landslide_data(n=5000, seed=42):
         "lithology": lithology,
         "severity": severity,
     })
-EOF
